@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-11-26T14:42:56+00:00",
+  "updated_at": "2026-12-01T14:00:14+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -1787,6 +1787,13 @@
       "thumb": "RUAの成就达成中闷闷.bdi_py_26_light_thumb.png",
       "full": "RUAの成就达成中闷闷.bdi_py_26_light_thumb.png",
       "file_id": "8224584388e93cf9527b51193330e5bb"
+    },
+    {
+      "name": "RUAの奶嘴小猪",
+      "file": "RUAの奶嘴小猪脆融合.bdi",
+      "thumb": "RUAの奶嘴小猪脆融合.bdi_py_26_light_thumb.png",
+      "full": "RUAの奶嘴小猪脆融合.bdi_py_26_light_thumb.png",
+      "file_id": "66c4427aa47a7c71420c5985afe7093f"
     }
   ]
 }
