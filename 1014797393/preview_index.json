@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-02T04:41:59+00:00",
+  "updated_at": "2026-12-02T04:42:34+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -1857,6 +1857,13 @@
       "thumb": "RUAの兔叽睡眠时间到2融合.bdi_py_26_light_thumb.png",
       "full": "RUAの兔叽睡眠时间到2融合.bdi_py_26_light_thumb.png",
       "file_id": "5a2d1c2739ebbb6262a6b507d20927d7"
+    },
+    {
+      "name": "RUAの兔叽睡眠时间到",
+      "file": "RUAの兔叽睡眠时间到1融合.bdi",
+      "thumb": "RUAの兔叽睡眠时间到1融合.bdi_py_26_light_thumb.png",
+      "full": "RUAの兔叽睡眠时间到1融合.bdi_py_26_light_thumb.png",
+      "file_id": "9ade2449333421300ca292906f72ad7a"
     }
   ]
 }
