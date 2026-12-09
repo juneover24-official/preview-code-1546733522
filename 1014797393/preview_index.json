@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-02T06:04:54+00:00",
+  "updated_at": "2026-12-09T10:19:56+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -1906,6 +1906,13 @@
       "thumb": "RUAの团圆小汤圆闷闷.bds_py_26_light_thumb.png",
       "full": "RUAの团圆小汤圆闷闷.bds_py_26_light_thumb.png",
       "file_id": "fe5a3cda2077f3004edbf6059c746391"
+    },
+    {
+      "name": "RUAの抹茶下午茶",
+      "file": "RUAの抹茶下午茶2.bdi",
+      "thumb": "RUAの抹茶下午茶2.bdi_py_26_light_thumb.png",
+      "full": "RUAの抹茶下午茶2.bdi_py_26_light_thumb.png",
+      "file_id": "d89a908032bb287729e21e8182d5f2ec"
     }
   ]
 }
