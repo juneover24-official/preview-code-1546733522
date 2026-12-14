@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-14T02:45:15+00:00",
+  "updated_at": "2026-12-14T02:46:58+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -2035,6 +2035,13 @@
       "thumb": "RUAの直播进行中2.bdi_py_26_light_thumb.png",
       "full": "RUAの直播进行中2.bdi_py_26_light_thumb.png",
       "file_id": "ec7e3a3760c8cc7d168397073577479c"
+    },
+    {
+      "name": "RUAの薄荷奶糕",
+      "file": "RUAの薄荷奶糕1.bdi",
+      "thumb": "RUAの薄荷奶糕1.bdi_py_26_light_thumb.png",
+      "full": "RUAの薄荷奶糕1.bdi_py_26_light_thumb.png",
+      "file_id": "efcebcf4a58b4db41e636a8812c6ad54"
     }
   ]
 }
