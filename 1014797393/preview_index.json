@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-14T02:37:28+00:00",
+  "updated_at": "2026-12-14T02:42:04+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -2014,6 +2014,13 @@
       "thumb": "RUAの漫画回忆录.bdi_py_26_light_thumb.png",
       "full": "RUAの漫画回忆录.bdi_py_26_light_thumb.png",
       "file_id": "56251e5013d8e0fdbc2cffca8346edf9"
+    },
+    {
+      "name": "RUAの鬼咒血器",
+      "file": "RUAの鬼咒血器1.bdi",
+      "thumb": "RUAの鬼咒血器1.bdi_py_26_light_thumb.png",
+      "full": "RUAの鬼咒血器1.bdi_py_26_light_thumb.png",
+      "file_id": "a4a9b29339e090d5d8ccbec1f75219be"
     }
   ]
 }
