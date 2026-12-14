@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-14T00:56:11+00:00",
+  "updated_at": "2026-12-14T00:56:48+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -1972,6 +1972,13 @@
       "thumb": "RUAの菠萝炒饭闷闷.bdi_py_26_light_thumb.png",
       "full": "RUAの菠萝炒饭闷闷.bdi_py_26_light_thumb.png",
       "file_id": "2237c849a3e8162e260327ad0ecf248b"
+    },
+    {
+      "name": "RUAの菠萝炒饭",
+      "file": "RUAの菠萝炒饭脆脆.bdi",
+      "thumb": "RUAの菠萝炒饭脆脆.bdi_py_26_light_thumb.png",
+      "full": "RUAの菠萝炒饭脆脆.bdi_py_26_light_thumb.png",
+      "file_id": "beaca86037934afb9a346494656ed0c9"
     }
   ]
 }
