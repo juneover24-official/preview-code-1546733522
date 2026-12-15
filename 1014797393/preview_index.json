@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-15T12:40:28+00:00",
+  "updated_at": "2026-12-15T12:40:35+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -2063,6 +2063,13 @@
       "thumb": "RUAの魔鬼恋人.bdi_py_26_light_thumb.png",
       "full": "RUAの魔鬼恋人.bdi_py_26_light_thumb.png",
       "file_id": "e5bd04ea53aecf18b2f8eedb6aaa35d2"
+    },
+    {
+      "name": "RUAの鼻嘎偷吃冰淇淋",
+      "file": "RUAの鼻嘎偷吃冰淇淋大动效.bdi",
+      "thumb": "RUAの鼻嘎偷吃冰淇淋大动效.bdi_py_26_light_thumb.png",
+      "full": "RUAの鼻嘎偷吃冰淇淋大动效.bdi_py_26_light_thumb.png",
+      "file_id": "8be6bc135bf0b962990bd0698a59237d"
     }
   ]
 }
