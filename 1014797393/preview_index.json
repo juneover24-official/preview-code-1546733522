@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-14T02:52:11+00:00",
+  "updated_at": "2026-12-15T12:40:20+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -2056,6 +2056,13 @@
       "thumb": "RUAの黑巧冰淇淋脆.bdi_py_26_light_thumb.png",
       "full": "RUAの黑巧冰淇淋脆.bdi_py_26_light_thumb.png",
       "file_id": "4a306b1de47a3607057c0db9e8279e3b"
+    },
+    {
+      "name": "RUAの魔鬼恋人",
+      "file": "RUAの魔鬼恋人.bdi",
+      "thumb": "RUAの魔鬼恋人.bdi_py_26_light_thumb.png",
+      "full": "RUAの魔鬼恋人.bdi_py_26_light_thumb.png",
+      "file_id": "e5bd04ea53aecf18b2f8eedb6aaa35d2"
     }
   ]
 }
