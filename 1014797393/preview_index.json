@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-15T12:42:03+00:00",
+  "updated_at": "2026-12-15T12:42:11+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -2084,6 +2084,13 @@
       "thumb": "RUAの蓝莓酱.bdi_py_26_light_thumb.png",
       "full": "RUAの蓝莓酱.bdi_py_26_light_thumb.png",
       "file_id": "22ccd398383550770de5712a1a2e2ef9"
+    },
+    {
+      "name": "RUAの蔬菜三明治",
+      "file": "RUAの蔬菜三明治.bdi",
+      "thumb": "RUAの蔬菜三明治.bdi_py_26_light_thumb.png",
+      "full": "RUAの蔬菜三明治.bdi_py_26_light_thumb.png",
+      "file_id": "75e7ef466247ccfee00c802ef713a4c6"
     }
   ]
 }
