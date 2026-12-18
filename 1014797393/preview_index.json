@@ -1,7 +1,7 @@
 {
   "qq_number": "1546733522",
   "group_number": "1014797393",
-  "updated_at": "2026-12-18T23:48:11+00:00",
+  "updated_at": "2026-12-18T23:48:39+00:00",
   "skins": [
     {
       "name": "RUAの粉黛花宴小漂浮",
@@ -2115,6 +2115,13 @@
       "file": "RUAの黑白童话闷闷.bdi",
       "thumb": "RUAの黑白童话闷闷.bdi_py_26_light_thumb.png",
       "full": "RUAの黑白童话闷闷.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "RUAの黑白童话",
+      "file": "RUAの黑白童话闷闷融合.bdi",
+      "thumb": "RUAの黑白童话闷闷融合.bdi_py_26_light_thumb.png",
+      "full": "RUAの黑白童话闷闷融合.bdi_py_26_light_thumb.png",
+      "file_id": "67cccfc692191194b9b73de427b05a00"
     }
   ]
 }
